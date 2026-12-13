@@ -1,0 +1,39 @@
+manufacturer,device,section,parameter_name,parameter_description,cc_msb,cc_lsb,cc_min_value,cc_max_value,cc_default_value,nrpn_msb,nrpn_lsb,nrpn_min_value,nrpn_max_value,nrpn_default_value,orientation,notes,usage
+Valeton,GP-50,Patches,Patch select,Selects patch 00-99 directly,0,,0,99,,,,,,,0-based,,0~99: Patch 00 to 99
+Valeton,GP-50,Global,Master volume,,1,,0,100,,,,,,,0-based,,0~100: Master volume
+Valeton,GP-50,Patches,Patch volume,,7,,0,100,,,,,,,0-based,,0~100: Patch volume
+Valeton,GP-50,Expression pedal,EXP parameter,,11,,0,100,,,,,,,0-based,,0~100: EXP parameter
+Valeton,GP-50,Expression pedal,EXP on/off,,13,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-50,Global,Master volume step,,17,,0,127,,,,,,,0-based,,0-63: Turn down by 1 step; 64-127: Turn up by 1 step
+Valeton,GP-50,Tempo,Patch BPM step,,19,,0,127,,,,,,,0-based,,0-63: Turn down by 1 step; 64-127: Turn up by 1 step
+Valeton,GP-50,Patches,Patch volume step,,21,,0,127,,,,,,,0-based,,0-63: Turn down by 1 step; 64-127: Turn up by 1 step
+Valeton,GP-50,Patches,Patch down,,24,,0,127,,,,,,,0-based,,
+Valeton,GP-50,Patches,Patch up,,25,,0,127,,,,,,,0-based,,
+Valeton,GP-50,Global,Unit mode,,28,,0,127,,,,,,,0-based,,0-63: Patch mode; 64-127: Stomp mode
+Valeton,GP-50,Modules,NR module on/off,,48,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-50,Modules,PRE module on/off,,49,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-50,Modules,DST module on/off,,50,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-50,Modules,N→S module on/off,,51,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-50,Modules,AMP module on/off,,52,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-50,Modules,CAB module on/off,,53,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-50,Modules,EQ module on/off,,54,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-50,Modules,MOD module on/off,,55,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-50,Modules,DLY module on/off,,56,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-50,Modules,RVB module on/off,,57,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-50,Global,Tuner on/off,,58,,0,127,,,,,,,0-based,,
+Valeton,GP-50,Looper,Looper on/off,,59,,0,127,,,,,,,0-based,,
+Valeton,GP-50,Looper,Looper record,,60,,0,127,,,,,,,0-based,,
+Valeton,GP-50,Looper,Looper play/stop,,62,,0,127,,,,,,,0-based,,0-63: Stop; 64-127: Play
+Valeton,GP-50,Looper,Delete loop,,65,,0,127,,,,,,,0-based,,
+Valeton,GP-50,Looper,Looper recording volume,,66,,0,100,,,,,,,0-based,,0~100: Recording volume
+Valeton,GP-50,Looper,Looper playback volume,,67,,0,100,,,,,,,0-based,,0~100: Playback volume
+Valeton,GP-50,Controls,CTRL 1,,69,,0,127,,,,,,,0-based,,
+Valeton,GP-50,Controls,CTRL 2,,70,,0,127,,,,,,,0-based,,
+Valeton,GP-50,Tempo,Tempo MSB,"Selects the tempo range, used with CC74",73,,0,2,,,,,,,0-based,,0: 40-127 BPM; 1: 128-255 BPM; 2: 256-260 BPM
+Valeton,GP-50,Tempo,Tempo LSB,Sets the tempo within the range selected by CC73,74,,0,127,,,,,,,0-based,CC73=0 with CC74=40-127 sets 40-127 BPM. CC73=1 with CC74=0-122 sets 128-255 BPM (as printed in the manual). CC73=2 with CC74=0-4 sets 256-260 BPM.,
+Valeton,GP-50,Tempo,Tap tempo on/off,,75,,0,127,,,,,,,0-based,,
+Valeton,GP-50,Drum machine,Drum machine menu on/off,,92,,0,127,,,,,,,0-based,,
+Valeton,GP-50,Drum machine,Drum machine play/stop,,93,,0,127,,,,,,,0-based,,
+Valeton,GP-50,Drum machine,Drum machine type,,94,,0,9,,,,,,,0-based,,
+Valeton,GP-50,Drum machine,Drum machine volume,,95,,0,100,,,,,,,0-based,,0~100: Drum machine volume
+Valeton,GP-50,Drum machine,Drum machine sync on/off,,96,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On

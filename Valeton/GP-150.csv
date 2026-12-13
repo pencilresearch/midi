@@ -1,0 +1,46 @@
+manufacturer,device,section,parameter_name,parameter_description,cc_msb,cc_lsb,cc_min_value,cc_max_value,cc_default_value,nrpn_msb,nrpn_lsb,nrpn_min_value,nrpn_max_value,nrpn_default_value,orientation,notes,usage
+Valeton,GP-150,Patches,Patch bank,"Bank select, followed by Program Change",0,,0,1,,,,,,,0-based,Patches 001-128: CC0=0 then PC 0-127. Patches 129-200: CC0=1 then PC 0-71.,0: Patches 001-128; 1: Patches 129-200
+Valeton,GP-150,Patches,Patch volume,,7,,0,100,,,,,,,0-based,,0~100: Patch volume
+Valeton,GP-150,Expression pedal,EXP 1 parameter,,11,,0,100,,,,,,,0-based,,0~100: EXP 1 parameter
+Valeton,GP-150,Expression pedal,EXP 2 parameter,,12,,0,100,,,,,,,0-based,,0~100: EXP 2 parameter
+Valeton,GP-150,Expression pedal,EXP 1 state switching,,13,,0,127,,,,,,,0-based,,0-63: A; 64-127: B
+Valeton,GP-150,Quick access knobs,Quick access knob 1,Sets the parameter assigned to quick access knob 1,16,,0,100,,,,,,,0-based,,0~100: Quick access knob 1
+Valeton,GP-150,Quick access knobs,Quick access knob 1 step,,17,,0,127,,,,,,,0-based,,0-63: Turn down by 1 step; 64-127: Turn up by 1 step
+Valeton,GP-150,Quick access knobs,Quick access knob 2,Sets the parameter assigned to quick access knob 2,18,,0,100,,,,,,,0-based,,0~100: Quick access knob 2
+Valeton,GP-150,Quick access knobs,Quick access knob 2 step,,19,,0,127,,,,,,,0-based,,0-63: Turn down by 1 step; 64-127: Turn up by 1 step
+Valeton,GP-150,Quick access knobs,Quick access knob 3,Sets the parameter assigned to quick access knob 3,20,,0,100,,,,,,,0-based,,0~100: Quick access knob 3
+Valeton,GP-150,Quick access knobs,Quick access knob 3 step,,21,,0,127,,,,,,,0-based,,0-63: Turn down by 1 step; 64-127: Turn up by 1 step
+Valeton,GP-150,Patches,Patch down,,24,,0,127,,,,,,,0-based,,
+Valeton,GP-150,Patches,Patch up,,25,,0,127,,,,,,,0-based,,
+Valeton,GP-150,Global,Unit mode,,28,,0,127,,,,,,,0-based,,0-63: Patch mode; 64-127: Stomp mode
+Valeton,GP-150,Modules,NR module on/off,,48,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-150,Modules,PRE module on/off,,49,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-150,Modules,WAH module on/off,,50,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-150,Modules,DST module on/off,,51,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-150,Modules,N→S/NAM module on/off,,52,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-150,Modules,AMP module on/off,,53,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-150,Modules,CAB module on/off,,54,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-150,Modules,EQ module on/off,,55,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-150,Modules,MOD module on/off,,56,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-150,Modules,DLY module on/off,,57,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-150,Modules,RVB module on/off,,58,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-150,Modules,VOL module on/off,,59,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-150,Global,Tuner,,60,,0,127,,,,,,,0-based,,
+Valeton,GP-150,Looper,Looper,,61,,0,127,,,,,,,0-based,,
+Valeton,GP-150,Looper,Looper record,,62,,0,127,,,,,,,0-based,,
+Valeton,GP-150,Looper,Looper auto record,,63,,0,127,,,,,,,0-based,,
+Valeton,GP-150,Looper,Looper play/stop,,64,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-150,Looper,Delete loop,,65,,0,127,,,,,,,0-based,,
+Valeton,GP-150,Looper,Looper recording volume,,66,,0,100,,,,,,,0-based,,0~100: Recording volume
+Valeton,GP-150,Looper,Looper playback volume,,67,,0,100,,,,,,,0-based,,0~100: Playback volume
+Valeton,GP-150,Looper,Looper placement,,68,,0,127,,,,,,,0-based,,0-63: Post; 64-127: Pre
+Valeton,GP-150,Controls,CTRL A,,69,,0,127,,,,,,,0-based,,
+Valeton,GP-150,Controls,CTRL B,,70,,0,127,,,,,,,0-based,,
+Valeton,GP-150,Tempo,Tempo MSB,"Selects the tempo range, used with CC74",73,,0,2,,,,,,,0-based,,0: 40-127 BPM; 1: 128-255 BPM; 2: 256-300 BPM
+Valeton,GP-150,Tempo,Tempo LSB,Sets the tempo within the range selected by CC73,74,,0,127,,,,,,,0-based,CC73=0 with CC74=40-127 sets 40-127 BPM. CC73=1 with CC74=0-127 sets 128-255 BPM. CC73=2 with CC74=0-44 sets 256-300 BPM.,
+Valeton,GP-150,Tempo,Tap tempo,,75,,0,127,,,,,,,0-based,,
+Valeton,GP-150,Drum machine,Drum machine menu,,92,,0,127,,,,,,,0-based,,
+Valeton,GP-150,Drum machine,Drum machine play/stop,,93,,0,127,,,,,,,0-based,,0-63: Stop; 64-127: Play
+Valeton,GP-150,Drum machine,Drum machine type MSB,"Selects the drum type range, used with CC95",94,,0,1,,,,,,,0-based,,0: Types 001-128; 1: Type 129
+Valeton,GP-150,Drum machine,Drum machine type,Selects the drum type within the range selected by CC94,95,,0,127,,,,,,,0-based,Types 001-128: CC94=0 with CC95=0-127. Type 129: CC94=1 with CC95=0.,
+Valeton,GP-150,Drum machine,Drum machine volume,,96,,0,100,,,,,,,0-based,,0~100: Drum machine volume

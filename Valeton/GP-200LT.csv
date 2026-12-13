@@ -1,0 +1,50 @@
+manufacturer,device,section,parameter_name,parameter_description,cc_msb,cc_lsb,cc_min_value,cc_max_value,cc_default_value,nrpn_msb,nrpn_lsb,nrpn_min_value,nrpn_max_value,nrpn_default_value,orientation,notes,usage
+Valeton,GP-200LT,Patches,Bank MSB,"Bank select, followed by Program Change",0,,0,1,,,,,,,0-based,As printed in the manual: patches 01-A to 32-D use CC0=1 then PC 0-127. Patches 33-A to 64-D use CC0=0 then PC 0-127.,0: Patches 33-A to 64-D; 1: Patches 01-A to 32-D
+Valeton,GP-200LT,Patches,Patch volume,,7,,0,100,,,,,,,0-based,,0~100: Patch volume
+Valeton,GP-200LT,Expression pedal,EXP 1,,11,,0,100,,,,,,,0-based,,0~100: EXP 1
+Valeton,GP-200LT,Expression pedal,EXP 1 A/B,,13,,0,127,,,,,,,0-based,,0-63: A; 64-127: B
+Valeton,GP-200LT,Quick access knobs,Quick access knob 1,Sets the parameter assigned to quick access knob 1,16,,0,100,,,,,,,0-based,,0~100: Quick access knob 1
+Valeton,GP-200LT,Quick access knobs,Quick access knob 1 step,,17,,0,127,,,,,,,0-based,,0-63: Turn down by 1 step; 64-127: Turn up by 1 step
+Valeton,GP-200LT,Quick access knobs,Quick access knob 2,Sets the parameter assigned to quick access knob 2,18,,0,100,,,,,,,0-based,,0~100: Quick access knob 2
+Valeton,GP-200LT,Quick access knobs,Quick access knob 2 step,,19,,0,127,,,,,,,0-based,,0-63: Turn down by 1 step; 64-127: Turn up by 1 step
+Valeton,GP-200LT,Quick access knobs,Quick access knob 3,Sets the parameter assigned to quick access knob 3,20,,0,100,,,,,,,0-based,,0~100: Quick access knob 3
+Valeton,GP-200LT,Quick access knobs,Quick access knob 3 step,,21,,0,127,,,,,,,0-based,,0-63: Turn down by 1 step; 64-127: Turn up by 1 step
+Valeton,GP-200LT,Patches,Bank down (initial mode),,22,,0,127,,,,,,,0-based,,
+Valeton,GP-200LT,Patches,Bank up (initial mode),,23,,0,127,,,,,,,0-based,,
+Valeton,GP-200LT,Patches,Patch down,,24,,0,127,,,,,,,0-based,,
+Valeton,GP-200LT,Patches,Patch up,,25,,0,127,,,,,,,0-based,,
+Valeton,GP-200LT,Patches,Bank down (wait mode),,26,,0,127,,,,,,,0-based,,
+Valeton,GP-200LT,Patches,Bank up (wait mode),,27,,0,127,,,,,,,0-based,,
+Valeton,GP-200LT,Patches,Bank (wait mode),,28,,0,127,,,,,,,0-based,,
+Valeton,GP-200LT,Modules,PRE module on/off,,48,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-200LT,Modules,DST module on/off,,49,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-200LT,Modules,AMP module on/off,,50,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-200LT,Modules,NR module on/off,,51,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-200LT,Modules,CAB module on/off,,52,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-200LT,Modules,EQ module on/off,,53,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-200LT,Modules,MOD module on/off,,54,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-200LT,Modules,DLY module on/off,,55,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-200LT,Modules,RVB module on/off,,56,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-200LT,Modules,WAH module on/off,,57,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-200LT,Global,Tuner on/off,,58,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-200LT,Looper,Looper on/off,,59,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Valeton,GP-200LT,Looper,Looper record,,60,,0,127,,,,,,,0-based,,
+Valeton,GP-200LT,Looper,Looper auto record,,61,,0,127,,,,,,,0-based,,
+Valeton,GP-200LT,Looper,Looper play/stop,,62,,0,127,,,,,,,0-based,,0-63: Stop; 64-127: Play
+Valeton,GP-200LT,Looper,Looper tempo,,63,,0,127,,,,,,,0-based,,0-63: Half speed; 64-127: Normal speed
+Valeton,GP-200LT,Looper,Looper playback status,,64,,0,127,,,,,,,0-based,,0-63: Reverse; 64-127: Normal
+Valeton,GP-200LT,Looper,Delete loop,,65,,0,127,,,,,,,0-based,,
+Valeton,GP-200LT,Looper,Looper recording volume,,66,,0,100,,,,,,,0-based,,0~100: Recording volume
+Valeton,GP-200LT,Looper,Looper playback volume,,67,,0,100,,,,,,,0-based,,0~100: Playback volume
+Valeton,GP-200LT,Looper,Looper placement,,68,,0,127,,,,,,,0-based,,0-63: Rear; 64-127: Front
+Valeton,GP-200LT,Controls,CTRL 1,,69,,0,127,,,,,,,0-based,,
+Valeton,GP-200LT,Controls,CTRL 2,,70,,0,127,,,,,,,0-based,,
+Valeton,GP-200LT,Controls,CTRL 3,,71,,0,127,,,,,,,0-based,,
+Valeton,GP-200LT,Controls,CTRL 4,,72,,0,127,,,,,,,0-based,,
+Valeton,GP-200LT,Tempo,Tempo MSB,"Selects the tempo range, used with CC74",73,,0,1,,,,,,,0-based,,0: 40-127 BPM; 1: 128-250 BPM
+Valeton,GP-200LT,Tempo,Tempo LSB,Sets the tempo within the range selected by CC73,74,,0,127,,,,,,,0-based,CC73=0 with CC74=40-127 sets 40-127 BPM. CC73=1 with CC74=0-122 sets 128-250 BPM.,
+Valeton,GP-200LT,Tempo,Tap tempo,,75,,0,127,,,,,,,0-based,,
+Valeton,GP-200LT,Drum machine,Drum machine menu on/off,,92,,0,127,,,,,,,0-based,Manual lists the value range as 0-100 but documents 64-127 as on,0-63: Off; 64-127: On
+Valeton,GP-200LT,Drum machine,Drum machine play/stop,,93,,0,127,,,,,,,0-based,,0-63: Stop; 64-127: Play
+Valeton,GP-200LT,Drum machine,Drum machine type,,94,,0,99,,,,,,,0-based,,
+Valeton,GP-200LT,Drum machine,Drum machine volume,,95,,0,100,,,,,,,0-based,,0~100: Drum machine volume
