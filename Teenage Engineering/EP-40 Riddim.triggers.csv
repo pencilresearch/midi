@@ -1,0 +1,6 @@
+manufacturer,device,section,sound_name,sound_description,midi_channel,note_number_min_value,note_number_max_value,note_number_default_value,comments,velocity_usage
+Teenage Engineering,EP-40 Riddim,Pads,Group A pads,"The twelve pads of group A, one per semitone in the order ""."", ""0"", ""ENTER"", ""1"", ... ""9""",omni,36,47,,Receives on all channels by default (system setting).,
+Teenage Engineering,EP-40 Riddim,Pads,Group B pads,"The twelve pads of group B, one per semitone in the order ""."", ""0"", ""ENTER"", ""1"", ... ""9""",omni,48,59,,Receives on all channels by default (system setting).,
+Teenage Engineering,EP-40 Riddim,Pads,Group C pads,"The twelve pads of group C, one per semitone in the order ""."", ""0"", ""ENTER"", ""1"", ... ""9""",omni,60,71,,Receives on all channels by default (system setting).,
+Teenage Engineering,EP-40 Riddim,Pads,Group D pads,"The twelve pads of group D, one per semitone in the order ""."", ""0"", ""ENTER"", ""1"", ... ""9""",omni,72,83,,Receives on all channels by default (system setting).,
+Teenage Engineering,EP-40 Riddim,Keys,Keys mode,"In keys mode, the full note range 0-127 is received",omni,0,127,,Receives on all channels by default (system setting).,

@@ -1,0 +1,14 @@
+manufacturer,device,section,parameter_name,parameter_description,cc_msb,cc_lsb,cc_min_value,cc_max_value,cc_default_value,nrpn_msb,nrpn_lsb,nrpn_min_value,nrpn_max_value,nrpn_default_value,orientation,notes,usage
+Teenage Engineering,EP-136 K.O. Sidekick,Channel,Gain,Input gain,20,,0,127,,,,,,,0-based,Received on MIDI channel 1 or 2 (the two mixer channels).,
+Teenage Engineering,EP-136 K.O. Sidekick,Channel,EQ high,,22,,0,127,,,,,,,centered,Received on MIDI channel 1 or 2 (the two mixer channels).,
+Teenage Engineering,EP-136 K.O. Sidekick,Channel,EQ mid,,23,,0,127,,,,,,,centered,Received on MIDI channel 1 or 2 (the two mixer channels).,
+Teenage Engineering,EP-136 K.O. Sidekick,Channel,EQ low,,24,,0,127,,,,,,,centered,Received on MIDI channel 1 or 2 (the two mixer channels).,
+Teenage Engineering,EP-136 K.O. Sidekick,Channel,Pan,,10,,0,127,,,,,,,centered,Received on MIDI channel 1 or 2 (the two mixer channels).,
+Teenage Engineering,EP-136 K.O. Sidekick,Channel,Fader,Channel level,7,,0,127,,,,,,,0-based,Received on MIDI channel 1 or 2 (the two mixer channels).,
+Teenage Engineering,EP-136 K.O. Sidekick,Channel,Compression,,12,,0,127,,,,,,,0-based,Received on MIDI channel 1 or 2 (the two mixer channels).,
+Teenage Engineering,EP-136 K.O. Sidekick,Channel,Saturation,,13,,0,127,,,,,,,0-based,Received on MIDI channel 1 or 2 (the two mixer channels).,
+Teenage Engineering,EP-136 K.O. Sidekick,Channel,FX amount,,1,,0,127,,,,,,,0-based,"Received on MIDI channel 1 or 2 (the two mixer channels). FX type is set with program change 1-6 and the FX parameter with pitch bend, both on channel 1-2.",
+Teenage Engineering,EP-136 K.O. Sidekick,Channel,Cue enable,,3,,0,127,,,,,,,0-based,Received on MIDI channel 1 or 2 (the two mixer channels). Values not documented by TE.,
+Teenage Engineering,EP-136 K.O. Sidekick,Master,Master cue mode,,27,,0,127,,,,,,,0-based,Received on MIDI channel 3 (master). Values not documented by TE.,
+Teenage Engineering,EP-136 K.O. Sidekick,Master,Master FX mode,,28,,0,127,,,,,,,0-based,Received on MIDI channel 3 (master). Values not documented by TE.,
+Teenage Engineering,EP-136 K.O. Sidekick,General,Local control,Turning local control off disables the knobs and buttons,122,,0,127,,,,,,,0-based,Standard MIDI channel mode message. TE's guide lists only the off state.,0: Local control off; 127: Local control on
