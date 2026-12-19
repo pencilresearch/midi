@@ -1,0 +1,14 @@
+manufacturer,device,section,parameter_name,parameter_description,cc_msb,cc_lsb,cc_min_value,cc_max_value,cc_default_value,nrpn_msb,nrpn_lsb,nrpn_min_value,nrpn_max_value,nrpn_default_value,orientation,notes,usage
+BOSS,RE-202,Delay,Tap time,Delay time set by 14-bit control value. time = (MSB x 128 + LSB) x (MAX - 50) / 16256 + 50,16,48,0,127,,,,,,,0-based,Maximum tap time is 1000 ms in Normal time mode and 2000 ms in Long time mode. When the MSB is received the LSB is treated as 0. Received when the MIDI CC IN parameter is set to ON,0~127: Tap time
+BOSS,RE-202,Delay,Repeat rate,,17,,0,127,,,,,,,0-based,Received when the MIDI CC IN parameter is set to ON,0~127: Repeat rate
+BOSS,RE-202,Delay,Intensity,,18,,0,127,,,,,,,0-based,Received when the MIDI CC IN parameter is set to ON,0~127: Intensity
+BOSS,RE-202,Delay,Echo volume,,19,,0,127,,,,,,,0-based,Received when the MIDI CC IN parameter is set to ON,0~127: Echo volume
+BOSS,RE-202,Tone,Bass,,20,,0,127,,,,,,,0-based,Received when the MIDI CC IN parameter is set to ON,0~127: Bass
+BOSS,RE-202,Tone,Treble,,21,,0,127,,,,,,,0-based,Received when the MIDI CC IN parameter is set to ON,0~127: Treble
+BOSS,RE-202,Reverb,Reverb volume,,22,,0,127,,,,,,,0-based,Received when the MIDI CC IN parameter is set to ON,0~127: Reverb volume
+BOSS,RE-202,Tape,Saturation,,23,,0,127,,,,,,,0-based,Received when the MIDI CC IN parameter is set to ON,0~127: Saturation
+BOSS,RE-202,Tape,Wow & flutter,,24,,0,127,,,,,,,0-based,Received when the MIDI CC IN parameter is set to ON,0~127: Wow & flutter
+BOSS,RE-202,Switches,Effect on/off,,27,,0,127,,,,,,,0-based,Received when the MIDI CC IN parameter is set to ON,0-63: Off; 64-127: On
+BOSS,RE-202,Switches,Tap tempo,,82,,0,127,,,,,,,0-based,Received when the MIDI CC IN parameter is set to ON,0-63: Off; 64-127: On
+BOSS,RE-202,Switches,Twist,,83,,0,127,,,,,,,0-based,Received when the MIDI CC IN parameter is set to ON,0-63: Off; 64-127: On
+BOSS,RE-202,Switches,Warp,,84,,0,127,,,,,,,0-based,Received when the MIDI CC IN parameter is set to ON,0-63: Off; 64-127: On

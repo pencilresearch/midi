@@ -1,0 +1,12 @@
+manufacturer,device,section,parameter_name,parameter_description,cc_msb,cc_lsb,cc_min_value,cc_max_value,cc_default_value,nrpn_msb,nrpn_lsb,nrpn_min_value,nrpn_max_value,nrpn_default_value,orientation,notes,usage
+BOSS,KATANA-Head Gen 3,Effects,Booster switch,,16,,0,127,,,,,,,0-based,Turning a knob in the EFFECTS section overrides this on/off setting,0-63: Off; 64-127: On
+BOSS,KATANA-Head Gen 3,Effects,Mod switch,,17,,0,127,,,,,,,0-based,Turning a knob in the EFFECTS section overrides this on/off setting,0-63: Off; 64-127: On
+BOSS,KATANA-Head Gen 3,Effects,FX switch,,18,,0,127,,,,,,,0-based,Turning a knob in the EFFECTS section overrides this on/off setting,0-63: Off; 64-127: On
+BOSS,KATANA-Head Gen 3,Effects,Delay switch,,19,,0,127,,,,,,,0-based,Turning a knob in the EFFECTS section overrides this on/off setting,0-63: Off; 64-127: On
+BOSS,KATANA-Head Gen 3,Effects,Reverb switch,,20,,0,127,,,,,,,0-based,Turning a knob in the EFFECTS section overrides this on/off setting,0-63: Off; 64-127: On
+BOSS,KATANA-Head Gen 3,Effects,Effect loop switch,,21,,0,127,,,,,,,0-based,Turning a knob in the EFFECTS section overrides this on/off setting,0-63: Off; 64-127: On
+BOSS,KATANA-Head Gen 3,Foot control,Expression pedal,EXP PEDAL jack. Requires a separately sold expression pedal,80,,0,127,,,,,,,0-based,,0~127: Expression pedal
+BOSS,KATANA-Head Gen 3,GA-FC,GA-FC expression pedal 1 (FX),Requires the separately sold GA-FC/GA-FC EX foot controller,81,,0,127,,,,,,,0-based,,0~127: Expression pedal 1
+BOSS,KATANA-Head Gen 3,GA-FC,GA-FC expression pedal 2 (volume),Requires the separately sold GA-FC/GA-FC EX foot controller,82,,0,127,,,,,,,0-based,,0~127: Expression pedal 2
+BOSS,KATANA-Head Gen 3,GA-FC,GA-FC FS1,Requires the separately sold GA-FC/GA-FC EX foot controller,83,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+BOSS,KATANA-Head Gen 3,GA-FC,GA-FC FS2,Requires the separately sold GA-FC/GA-FC EX foot controller,84,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
