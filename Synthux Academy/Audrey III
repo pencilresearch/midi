@@ -1,0 +1,27 @@
+manufacturer,device,section,parameter_name,parameter_description,cc_msb,cc_lsb,cc_min_value,cc_max_value,cc_default_value,nrpn_msb,nrpn_lsb,nrpn_min_value,nrpn_max_value,nrpn_default_value,orientation,notes,usage
+Synthux Academy,Audrey III,Pitch,Tune,Continuous tuning over ±12 semitones,20,,0,127,,,,,,,centered,,0~127: Tune
+Synthux Academy,Audrey III,Pitch,Tune in semitones,Transposition in semitone steps,21,,0,127,,,,,,,centered,64 is no transposition. About 5 values per semitone,0~127: Semitone transposition
+Synthux Academy,Audrey III,Input,Input level,,22,,0,127,,,,,,,0-based,,0~127: Input level
+Synthux Academy,Audrey III,Input,Input ducking,,23,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Synthux Academy,Audrey III,String,Body,,70,,0,127,,,,,,,0-based,,0~127: Body
+Synthux Academy,Audrey III,String,Feedback,,71,,0,127,,,,,,,0-based,,0~127: Feedback
+Synthux Academy,Audrey III,String,Decay,,72,,0,127,,,,,,,0-based,,0~127: Decay
+Synthux Academy,Audrey III,String,Body tracking,,85,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Synthux Academy,Audrey III,String,Drone,,86,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Synthux Academy,Audrey III,Filter,Low pass,,74,,0,127,,,,,,,0-based,,0~127: Low pass
+Synthux Academy,Audrey III,Filter,High pass,,81,,0,127,,,,,,,0-based,,0~127: High pass
+Synthux Academy,Audrey III,Pump,Pump trigger,Fires the pump,3,,0,127,,,,,,,0-based,Any value fires it,0-127: Trigger
+Synthux Academy,Audrey III,Pump,Pump amount,,24,,0,127,,,,,,,0-based,,0~127: Pump amount
+Synthux Academy,Audrey III,Pump,Pump length,,25,,0,127,,,,,,,0-based,,0~127: Pump length
+Synthux Academy,Audrey III,Pump,Pump interval,,26,,0,127,,,,,,,0-based,,0-42: 1/4; 43-85: 1/2; 86-127: 1 bar
+Synthux Academy,Audrey III,Pump,Auto pump,,87,,0,127,,,,,,,0-based,,0-63: Off; 64-127: On
+Synthux Academy,Audrey III,Echo,Echo send,,92,,0,127,,,,,,,0-based,,0~127: Echo send
+Synthux Academy,Audrey III,Echo,Echo repeats,,12,,0,127,,,,,,,0-based,,0~127: Echo repeats
+Synthux Academy,Audrey III,Echo,Echo time (free),Unsynced echo time,13,,0,127,,,,,,,0-based,Cancels a synced division set by CC 14,0~127: Echo time
+Synthux Academy,Audrey III,Echo,Echo time (synced),Echo time synced to tempo,14,,0,127,,,,,,,0-based,,0-21: 1/16; 22-42: 1/8; 43-63: Dotted 1/8; 64-85: 1/4; 86-106: Dotted 1/4; 107-127: 1/2
+Synthux Academy,Audrey III,Reverb,Reverb send,,91,,0,127,,,,,,,0-based,,0~127: Reverb send
+Synthux Academy,Audrey III,Reverb,Reverb decay,,90,,0,127,,,,,,,0-based,,0~127: Reverb decay
+Synthux Academy,Audrey III,Global,Output level,,7,,0,127,,,,,,,0-based,,0~127: Output level
+Synthux Academy,Audrey III,Global,Mode,,88,,0,127,,,,,,,0-based,,0-42: Mode 1; 43-85: Mode 2; 86-127: Mode 3
+Synthux Academy,Audrey III,Global,All sound off,,120,,0,127,,,,,,,0-based,,0-127: All sound off
+Synthux Academy,Audrey III,Global,All notes off,,123,,0,127,,,,,,,0-based,,0-127: All notes off
